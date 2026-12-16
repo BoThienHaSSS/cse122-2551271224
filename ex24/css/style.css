@@ -1,0 +1,81 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  padding: 32px 16px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #1e293b;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.pricing { max-width: 1040px; margin: 0 auto; text-align: center; }
+.pricing h1 { font-size: 1.75rem; }
+.subtitle { margin: 4px 0 36px; font-size: 0.95rem; color: #64748b; }
+
+/* Lưới 3 cột, các thẻ tự cao bằng nhau */
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* Flexbox dọc trong thẻ */
+.plan {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  background: #ffffff;
+  border: 2px solid transparent;   /* giữ 3 nút thẳng hàng */
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* Gói nổi bật */
+.plan.hot {
+  border: 2px solid #4f46e5;
+  transform: translateY(-10px);
+  box-shadow: 0 14px 32px rgba(79, 70, 229, 0.22);
+}
+
+.badge {
+  align-self: center;
+  padding: 4px 14px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #4338ca;
+  background: #eef2ff;
+  border-radius: 999px;
+}
+.plan h2 { margin-top: 10px; font-size: 1.15rem; }
+.price { font-size: 0.9rem; color: #64748b; }
+.price strong { font-size: 2.4rem; color: #1e293b; }
+
+/* Danh sách chiếm phần còn lại, đẩy nút xuống đáy */
+.plan ul {
+  flex: 1;
+  margin: 16px 0 32px;
+  list-style: none;
+  font-size: 0.9rem;
+  line-height: 2;
+  color: #334155;
+}
+
+.btn {
+  padding: 12px;
+  font: inherit;
+  font-weight: 700;
+  color: #1e293b;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+.btn:hover { filter: brightness(0.94); }
+.plan.hot .btn { color: #ffffff; background: #4f46e5; }
+
+/* Màn hình hẹp: 1 cột, bỏ nhấc thẻ Pro */
+@media (max-width: 768px) {
+  .plans { grid-template-columns: 1fr; }
+  .plan.hot { transform: none; }
+}
