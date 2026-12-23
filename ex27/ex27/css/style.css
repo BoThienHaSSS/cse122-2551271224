@@ -1,0 +1,9 @@
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
+
+/* Giữ xuống dòng giữa lịch trình và giá vé trong hộp thoại */
+#mdBody {
+  white-space: pre-line;
+}
