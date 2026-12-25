@@ -1,0 +1,12 @@
+/* Bài 30 - Bảng điều khiển quản trị CSE.TLU Admin */
+
+/* Thanh bên rộng cố định 230px */
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+}
+
+/* Thanh tiến độ cao 6px */
+.progress {
+  --bs-progress-height: 6px;
+}
