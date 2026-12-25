@@ -1,0 +1,17 @@
+/* Bài 29 - Bảng kết quả học tập */
+
+body {
+  min-height: 100vh;
+  padding: 1.5rem 0;
+}
+
+/* Giới hạn chiều rộng khung giống giao diện mục tiêu */
+.container {
+  max-width: 45rem;
+}
+
+/* Giữ nội dung ô trên một dòng để bảng cuộn ngang trên điện thoại */
+.table th,
+.table td {
+  white-space: nowrap;
+}
